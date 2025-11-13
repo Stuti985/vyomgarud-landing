@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# vyomgarud-landing
+Modern, responsive landing page for VyomGarud — a UAV &amp; drone systems company. Built with React and Tailwind CSS, showcasing precision engineering, autonomy, and military-grade design.
+>>>>>>> 53fe9c025ac43295c79dbe1c0bb4b948a4edfdaa
