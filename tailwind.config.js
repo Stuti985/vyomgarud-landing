@@ -1,18 +1,18 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: [
-    "./src/**/*.{js,jsx,ts,tsx}"
-  ],
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}"],
   theme: {
     extend: {
       colors: {
+        charcoal: "#1c1c1c",
         orange: "#ff7b00",
-        charcoal: "#1e1e1e"
       },
       fontFamily: {
-        sans: ['Poppins', 'Inter', 'Montserrat', 'sans-serif']
-      }
+        poppins: ["Poppins", "sans-serif"],
+        inter: ["Inter", "sans-serif"],
+        montserrat: ["Montserrat", "sans-serif"],
+      },
     },
   },
   plugins: [],
-}
+};

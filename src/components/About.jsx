@@ -1,13 +1,23 @@
 import React from "react";
+import { motion } from "framer-motion";
+import { fadeInUp } from "../utils/motion";
 
-export default function About() {
+function About() {
   return (
-    <section className="py-20 px-4 bg-gray-900 text-white text-center">
-      <h2 className="text-3xl font-semibold mb-6">About VyomGarud</h2>
-      <p className="max-w-2xl mx-auto text-gray-300">
-        VyomGarud is a leader in UAV systems, delivering military-grade drones
-        with advanced autonomy, precision engineering, and unmatched reliability.
+    <motion.section
+      className="py-20 bg-gray-800 text-center"
+      variants={fadeInUp}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true }}
+    >
+      <h2 className="text-4xl font-bold mb-6 text-indigo-400">About Us</h2>
+      <p className="max-w-3xl mx-auto text-gray-300 text-lg leading-relaxed">
+        At <span className="text-indigo-400">Vyom Garud</span>, we blend creativity and
+        innovation to craft meaningful digital experiences.
       </p>
-    </section>
+    </motion.section>
   );
 }
+
+export default About;

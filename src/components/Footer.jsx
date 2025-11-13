@@ -1,30 +1,39 @@
 import React from "react";
 
-export default function Footer() {
+function Footer() {
   return (
-    <footer className="py-10 px-4 bg-gray-800 text-center text-white">
-      <h2 className="text-2xl font-semibold mb-4">Contact Us</h2>
-      <p className="mb-4">Email: info@vyomgarud.com | Phone: +91 8881444693</p>
-      <form className="flex flex-col max-w-md mx-auto gap-4">
-        <input
-          type="text"
-          placeholder="Name"
-          className="p-3 rounded text-black"
-        />
-        <input
-          type="email"
-          placeholder="Email"
-          className="p-3 rounded text-black"
-        />
-        <textarea
-          placeholder="Message"
-          className="p-3 rounded text-black"
-        />
-        <button className="bg-orange text-white px-6 py-3 rounded hover:bg-white hover:text-orange transition">
-          Send
-        </button>
-      </form>
-      <p className="mt-6 text-gray-400">© 2025 VyomGarud. All rights reserved.</p>
+    <footer className="py-8 bg-gray-900 border-t border-gray-700 text-center">
+      <p className="text-gray-400">
+        © {new Date().getFullYear()} Vyom Garud. All Rights Reserved.
+      </p>
+      <div className="flex justify-center mt-4 gap-6 text-gray-400">
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-indigo-400 transition"
+        >
+          Facebook
+        </a>
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-indigo-400 transition"
+        >
+          Instagram
+        </a>
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-indigo-400 transition"
+        >
+          LinkedIn
+        </a>
+      </div>
     </footer>
   );
 }
+
+export default Footer;
