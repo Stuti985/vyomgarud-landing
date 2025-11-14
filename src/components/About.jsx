@@ -1,23 +1,28 @@
 import React from "react";
-import { motion } from "framer-motion";
-import { fadeInUp } from "../utils/motion";
+import Reveal from "./Reveal";
 
-function About() {
+const About = () => {
   return (
-    <motion.section
-      className="py-20 bg-gray-800 text-center"
-      variants={fadeInUp}
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true }}
+    <section
+      id="about"
+      className="py-20 px-6 md:px-20 bg-[#11151a] text-center"
     >
-      <h2 className="text-4xl font-bold mb-6 text-indigo-400">About Us</h2>
-      <p className="max-w-3xl mx-auto text-gray-300 text-lg leading-relaxed">
-        At <span className="text-indigo-400">Vyom Garud</span>, we blend creativity and
-        innovation to craft meaningful digital experiences.
-      </p>
-    </motion.section>
+      <Reveal>
+        <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 tracking-wide">
+          About Us
+        </h2>
+      </Reveal>
+
+      <Reveal>
+        <p className="max-w-3xl mx-auto text-gray-300 text-lg leading-relaxed">
+          VyomGarud builds next-generation UAV systems with advanced autonomy,
+          battlefield-ready durability, and precision engineering. Our mission
+          is to deliver dependable aerial systems that empower defence,
+          surveillance, and industrial operations worldwide.
+        </p>
+      </Reveal>
+    </section>
   );
-}
+};
 
 export default About;
