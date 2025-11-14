@@ -12,7 +12,7 @@ import FloatingContact from "./components/FloatingContact";
 function App() {
   const [darkMode, setDarkMode] = useState(true);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [active, setActive] = useState("hero"); // active section id
+  const [active, setActive] = useState("hero");
 
   useEffect(() => {
     const saved = localStorage.getItem("vg-darkMode");
@@ -59,7 +59,6 @@ function App() {
             <a href="#products" className={`transition ${active === "products" ? "text-white border-b-2 border-accent pb-1" : "text-gray-300 hover:text-white"}`}>Products</a>
             <a href="#highlights" className={`transition ${active === "highlights" ? "text-white border-b-2 border-accent pb-1" : "text-gray-300 hover:text-white"}`}>Highlights</a>
             <a href="#contact" className={`transition ${active === "contact" ? "text-white border-b-2 border-accent pb-1" : "text-gray-300 hover:text-white"}`}>Contact</a>
-            <a href="#contact" className="ml-2 inline-block bg-accent text-black px-3 py-1 rounded text-sm font-semibold">Request Demo</a>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -97,6 +96,7 @@ function App() {
         <div id="contact"><Contact /></div>
         <Footer />
       </main>
+
       <BackToTop />
       <FloatingContact />
     </div>

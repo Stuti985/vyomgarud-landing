@@ -7,19 +7,17 @@ const Hero = () => {
 
   return (
     <section
-      className="relative min-h-[80vh] flex items-center"
+      id="hero"
+      className="min-h-[80vh] flex items-center"
+      style={{
+        backgroundImage: `linear-gradient(to bottom, rgba(12,15,18,0.65), rgba(17,21,26,0.6)), url('${bgUrl}')`,
+        backgroundPosition: "center",
+        backgroundSize: "cover",
+        backgroundRepeat: "no-repeat",
+      }}
       aria-label="VyomGarud hero"
     >
-      <div
-        className="absolute inset-0 bg-center bg-cover bg-no-repeat"
-        style={{
-          backgroundImage: `url('${bgUrl}')`,
-        }}
-        aria-hidden="true"
-      />
-
-      <div className="absolute inset-0 bg-black/65" aria-hidden="true" />
-      <div className="relative z-10 max-w-6xl mx-auto px-6 py-24">
+      <div className="max-w-6xl mx-auto px-6 py-24">
         <div className="md:w-2/3 lg:w-1/2">
           <motion.h1
             className="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-white font-montserrat tracking-tight drop-shadow-md"
@@ -54,15 +52,6 @@ const Hero = () => {
               whileTap={{ scale: 0.98 }}
             >
               Explore Our Drones
-            </motion.a>
-
-            <motion.a
-              href="#contact"
-              className="inline-flex items-center justify-center px-5 py-2 rounded-full border border-[#2a3036] text-gray-300 hover:text-white hover:bg-[#11151a]/60 transition"
-              whileHover={{ scale: 1.03 }}
-              aria-label="Contact us for demo"
-            >
-              Request Demo
             </motion.a>
           </motion.div>
         </div>
