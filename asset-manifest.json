@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/vyomgarud-landing/static/css/main.07270da4.css",
-    "main.js": "/vyomgarud-landing/static/js/main.39152b26.js",
+    "main.css": "/vyomgarud-landing/static/css/main.77d5f959.css",
+    "main.js": "/vyomgarud-landing/static/js/main.6cf9df94.js",
     "index.html": "/vyomgarud-landing/index.html",
-    "main.07270da4.css.map": "/vyomgarud-landing/static/css/main.07270da4.css.map",
-    "main.39152b26.js.map": "/vyomgarud-landing/static/js/main.39152b26.js.map"
+    "main.77d5f959.css.map": "/vyomgarud-landing/static/css/main.77d5f959.css.map",
+    "main.6cf9df94.js.map": "/vyomgarud-landing/static/js/main.6cf9df94.js.map"
   },
   "entrypoints": [
-    "static/css/main.07270da4.css",
-    "static/js/main.39152b26.js"
+    "static/css/main.77d5f959.css",
+    "static/js/main.6cf9df94.js"
   ]
 }
