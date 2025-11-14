@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/vyomgarud-landing/static/css/main.6e179f4e.css",
+    "main.js": "/vyomgarud-landing/static/js/main.ea35ef6f.js",
+    "index.html": "/vyomgarud-landing/index.html",
+    "main.6e179f4e.css.map": "/vyomgarud-landing/static/css/main.6e179f4e.css.map",
+    "main.ea35ef6f.js.map": "/vyomgarud-landing/static/js/main.ea35ef6f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6e179f4e.css",
+    "static/js/main.ea35ef6f.js"
+  ]
+}
